@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Public Sans", system-ui, sans-serif;
+  --color-ink: #0f2a3d;
+  --color-paper: #eef2f4;
+  --color-low: #2f7d5b;
+  --color-watch: #946a00;
+  --color-high: #b9490a;
+  --color-severe: #b3261e;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
